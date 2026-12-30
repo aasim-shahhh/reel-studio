@@ -1,0 +1,12 @@
+{
+  "name": "reel-studio",
+  "description": "Skills for making and scheduling animated reels.",
+  "owner": { "name": "Aasim Shah" },
+  "plugins": [
+    {
+      "name": "reel-studio",
+      "source": "./",
+      "description": "Make animated 3D explainer reels, alone or in parallel batches, and schedule them on Instagram through Meta Business Suite."
+    }
+  ]
+}

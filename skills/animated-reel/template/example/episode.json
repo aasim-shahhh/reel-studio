@@ -1,0 +1,23 @@
+{
+ "show": "fyremaps", "ep": 7, "title": "What are those numbers on my map", "cover": 1.9,
+ "lines": [
+  {"id": "h1", "say": "[curious] Fire, what are these weird numbers on my map?", "speed": 1.08},
+  {"id": "e1", "say": "[amused] Read them to me.", "speed": 1.03},
+  {"id": "h2", "say": "[deadpan] Forty point seven. Minus seventy-four.", "speed": 1.05},
+  {"id": "e2", "say": "[proud] That's a spot in New York.", "speed": 1.05, "gap": 0.2},
+  {"id": "h3", "say": "[amazed] How do you know that?", "speed": 1.05},
+  {"id": "e3", "say": "[warm] Imagine the world is covered in little squares. The numbers tell you which square. They are called coordinates.", "speed": 1.1, "gap": 0.2},
+  {"id": "h4", "say": "[excited] Like a treasure map!", "speed": 1.03},
+  {"id": "e4", "say": "[warm] Exactly. The first number is latitude. How far up or down you are. It starts at the equator.", "speed": 1.1},
+  {"id": "h5", "say": "[curious] And the second one?", "stability": 1, "speed": 1.05},
+  {"id": "e5", "say": "[warm] Longitude. How far left or right you are. It starts at a line in London.", "speed": 1.1, "gap": 0.2},
+  {"id": "h6", "say": "[confused] Why so many digits after the dot?", "speed": 1.06},
+  {"id": "e6", "say": "[playful] More digits, smaller square. One digit finds your city. Five digits find your front door.", "speed": 1.08, "gap": 0.2},
+  {"id": "h7", "say": "[thoughtful] So what is at zero, zero?", "speed": 1.03, "gap": 0.2},
+  {"id": "e7", "say": "[deadpan] Ocean. Just ocean.", "speed": 1, "gap": 0.3},
+  {"id": "h8", "say": "[worried] I told my friend to meet me there.", "speed": 1.03, "gap": 0.25},
+  {"id": "e8", "say": "[deadpan] I hope your friend can swim.", "speed": 1.03, "gap": 0.4}
+ ],
+ "sfx": [["e3",-1,"whoosh"],["e3",3,"run"],["e3",12,"pop"],["e3",17,"ding"],["e4",-1,"whoosh"],["e4",5,"pop"],["e4",17,"ding"],["e5",-1,"whoosh"],["e5",12,"ding"],["e6",-1,"whoosh"],["e6",1,"type"],["e6",4,"pop"],["e6",9,"high"],["e7",-1,"whoosh"],["e7",0,"thud"]],
+ "quiet": ["e7","e8"]
+}
